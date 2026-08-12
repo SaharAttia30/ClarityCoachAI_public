@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-background text-brand-brown font-sans !important;
+  }
+  ::selection {
+    background: #C8C7E6; /* gentle muted lavender */
+    color: #314755;      /* deep slate for readability */
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-brand-brown;
+  }
+  .iconBtn {
+  /* white background, solid black icon  border */
+  @apply bg-white text-brand-brown border border-brand-brown rounded-full
+         w-16 h-16 flex items-center justify-center
+         text-4xl shadow-md disabled:opacity-40;
+}
+}

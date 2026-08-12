@@ -1,0 +1,17 @@
+
+{
+  "name": "AI Empathy Coach",
+  "short_name": "EmpathyCoach",
+  "description": "Gentle AI coaching for self-understanding.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFF8F0",
+  "theme_color": "#CFAE74",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48 72x72 96x96 144x144 192x192 256x256 384x384 512x512",
+      "type": "image/x-icon"
+    }
+  ]
+}
